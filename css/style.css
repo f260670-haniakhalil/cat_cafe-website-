@@ -735,3 +735,120 @@ footer{
 /* ==========================================
    8. CONTACT PAGE (Anoosha)
    ========================================== */
+
+   .contact-hero {
+    letter-spacing: 1.8px;
+    padding: 40px 20px 100px;
+    text-align:center;
+    background-image: linear-gradient(rgba(59, 74, 52, 0.5), rgba(59, 74, 52, 0.6)),  url(../images/contact-bg.jpg) ;
+    background-size: cover;
+    background-position: center;
+   }
+   .contact-hero h1{
+    margin-top: 100px;
+    font-size: 48px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.712);
+    color: var(--cream);
+     line-height: 1.6em;
+   }
+   .contact-hero p{
+    margin-top: 30px;
+    color: var(--cream);
+   }
+/*container*/
+   .container-contact{
+        padding:80px 60px;
+        display:flex;
+        justify-content: space-between;
+        flex-wrap:wrap;
+       gap: 40px;
+   }
+   .contact-visit{
+    flex: 1 1 450px;
+    padding-right: 50px;
+   }
+   .contact-visit h2{
+       /* margin-bottom:5%;*/
+        color: #3B4A34; 
+   }
+     .contact-visit p{
+        margin-bottom:20px;
+        color: #6F8464; 
+
+   }
+
+    .contact-visit ul {
+        list-style: none;
+        padding: 0;
+    }
+    .contact-visit ul li{
+        display:flex;
+        align-items: flex-start;
+        margin-bottom: 18px;
+        
+    }
+
+    .contact-icon{
+        width: 45px;
+        flex-shrink: 0;
+    }
+    
+    .contact-icon span{
+         font-size: 27px;
+    }
+
+    .contact-message{
+        color: #6F8464; 
+    }
+    .contact-message strong{
+        color: #3B4A34;
+    }
+
+    .contact-hours{
+        flex: 1 1 350px; 
+        background-color: var(--light-cream);
+        padding:30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .contact-hours:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+    }
+
+    .contact-hours p{
+        font-size: 15px;
+        padding: 5px;
+        color: #809475;
+    }
+    .day-rows{
+        color: #6F8464;
+        flex-grow: 1; 
+        display:flex;
+        justify-content: space-between;
+        padding: 5px;
+        border-bottom: 2px dotted ;
+        padding-bottom: 10px;
+    }
+   
+    .container-map{
+        padding: 50px;
+        background-color: #FAF5E9;
+    }
+    .contact-map{
+        width: 80%;
+        height: 500px;
+        margin: 0 auto;
+    }
+
+    .contact-map iframe{
+        width: 100%; 
+        
+    }
+
+    .container-map h2{
+        text-align: center;
+        margin-bottom: 10px;
+    }
