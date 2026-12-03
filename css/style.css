@@ -833,6 +833,45 @@ footer{
         padding-bottom: 10px;
     }
    
+    .container-form{
+        padding: 50px;
+        background-color: #fffffe;
+         
+    }
+    .contact-form form{
+        width: 80%;
+        height: 399px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+    }
+     .contact-form h2{
+        text-align: center;
+        margin-bottom: 15px;
+     }
+
+     .contact-form form .form-input{
+        margin-bottom: 20px;
+        padding: 10px;
+        border: 1px solid #C6CEB8;
+        border-radius: 5px;
+        font-size: 16px;
+     }
+
+    .contact-form form .form-button{
+        padding: 12px;
+        background-color: #6F8464;
+        color: #fffffe;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    .contact-form form .form-button:hover{
+        background-color: #3B4A34;
+        color: #fffffe;
+    }
+    
     .container-map{
         padding: 50px;
         background-color: #FAF5E9;
