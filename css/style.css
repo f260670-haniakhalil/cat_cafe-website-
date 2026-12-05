@@ -768,7 +768,6 @@ footer{
     padding-right: 50px;
    }
    .contact-visit h2{
-       /* margin-bottom:5%;*/
         color: #3B4A34; 
    }
      .contact-visit p{
@@ -788,6 +787,7 @@ footer{
         
     }
 
+
     .contact-icon{
         width: 45px;
         flex-shrink: 0;
@@ -802,6 +802,16 @@ footer{
     }
     .contact-message strong{
         color: #3B4A34;
+    }
+
+    .contact-message a{
+        color: #6F8464; 
+        transition: 0.3s;
+  
+    }
+    .contact-message a:hover{
+        color: var(--accent);
+        transform: translateY(-2px); 
     }
 
     .contact-hours{
@@ -835,8 +845,7 @@ footer{
    
     .container-form{
         padding: 50px;
-        background-color: #fffffe;
-         
+        background-color: #FAF5E9;     
     }
     .contact-form form{
         width: 80%;
@@ -856,8 +865,9 @@ footer{
         border: 1px solid #C6CEB8;
         border-radius: 5px;
         font-size: 16px;
+        font-family: var(--body-font);
      }
-
+    
     .contact-form form .form-button{
         padding: 12px;
         background-color: #6F8464;
@@ -874,7 +884,7 @@ footer{
     
     .container-map{
         padding: 50px;
-        background-color: #FAF5E9;
+        background-color: #EFE2C6;
     }
     .contact-map{
         width: 80%;
